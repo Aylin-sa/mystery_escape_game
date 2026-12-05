@@ -12,7 +12,7 @@ def play_room():
     has_key = False
 
     while True:
-        print()
+        print("look every where first and then try to open the door")
         print("What do you want to do?")
         print("1. Check the door")
         print("2. Look under the table")
