@@ -10,3 +10,14 @@
 3. play the game
 ```
 
+## Feature
+- give errore to the wrong massage
+- add more chooses
+- make it more intersting
+  
+## Screen shot
+![](sreenshot/Screenshot.png)
+
+## Contributors
+
+### My self 
