@@ -19,6 +19,14 @@ def play_room():
         print("3. Look at the window")
 
         choice = input("Choose 1, 2, or 3: ")
+        if choice == 1:
+            print("your score is 100")
+        if choice == 2:
+            print("your score is 85")
+        if choice == 3 :
+            print("your score is 75")
+        else:
+            print("0")
 
         if choice == "1":
             if has_key:
@@ -48,6 +56,8 @@ def play_room():
             print()
             print("Congratulations! You escaped!")
             return
+        
+
 
 
 def main():
