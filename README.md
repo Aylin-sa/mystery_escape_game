@@ -10,4 +10,3 @@
 3. play the game
 ```
 
-~
